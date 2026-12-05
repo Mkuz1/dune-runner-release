@@ -1,0 +1,11 @@
+{
+  "versionCode": 52,
+  "versionName": "1.2.42",
+  "sha": "333bd4b",
+  "date": "2026-12-05T10:41:15Z",
+  "notes": "Call the truck a 6x6 everywhere (site, manifest, store draft) (#6)",
+  "apk": "https://raw.githubusercontent.com/Mkuz1/dune-runner-release/main/DuneRunner.apk",
+  "apkSize": 9378532,
+  "ipa": "https://raw.githubusercontent.com/Mkuz1/dune-runner-release/main/DuneRunner.ipa",
+  "ipaSize": 11091561
+}
